@@ -1,0 +1,21 @@
+:toc:
+
+== Preparation
+
+Included with releases of the Translation Pack is a tool called `VerifyData.exe`. This tool can check your installed game data to ensure that is correct for the given patch version of the game.
+
+You can check what patch version you are at by opening `dlinfo\versionlist` in the game directory with a text editor such as Notepad.
+
+* If you have any files marked as "Bad" or "Missing", you should replace them with good copies.
+* If you have any files marked as "Unknown", you should delete them.
+
+Before continuing with installation, it is highly recommended you make a full backup of the `nativePC` directory if you want to revert a Translation Pack installation.
+
+== Installation
+
+*_Do not blindly use older translation packs with newer patch versions. While sometimes issues are minimal, this can cause many issues with the game: crashing, wrong text, missing NPCs, etc._*
+
+. https://github.com/riftcrystal/DDO-Translation/releases[Download the translation patch available for your patch version].
+** You can extract the 7z archive using an archiver such as http://www.7-zip.org/download.html[7-zip].
+. Overwrite existing files in the game directory.
+. That's it.
