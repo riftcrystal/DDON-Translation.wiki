@@ -1,0 +1,12 @@
+:toc:
+
+If you are new to Git or version control please take some time to https://help.github.com/categories/collaborating/[read through GitHub's guide on using Git].
+
+When doing translation please open up your own branch for your changes. When you feel that your edits are ready for review, please open a pull request to have your branch merged into master. This lets people see your request along with the changes, and allows everyone to comment/feedback on it before merging. If you are unsure of how branching works please read the GitHub wiki or other guides on Git branching.
+
+Each XML file has an entry for the original Japanese text encased in an `&lt;original&gt;&lt;/original&gt;` tag. When entering in your translation simply press enter to make a new line and encase your translated text in a `&lt;translation&gt;&lt;/translation&gt;` tag. If you are unsure of what this looks like please take a look at some files that have already been translated to see an example.
+
+If you plan to are are contributing, please be sure to read through the following guidelines. *These will be enforced and any pull request submitted may be rejected if you fail to follow them.*
+
+* https://github.com/riftcrystal/DDO-Translation/wiki/Formatting-Guidelines[Formatting Guidelines] when dealing with text formatting and editing the XML files.
+* https://github.com/riftcrystal/DDO-Translation/wiki/Translation-Guidelines[Translation Guidelines] when translating content.
