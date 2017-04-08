@@ -10,13 +10,15 @@ These guidelines specifically pertain to formatting. Please also refer to [Trans
 * Validate your edits using https://github.com/riftcrystal/DDO-Translation/blob/master/message_resource.xsd[message_resource.xsd] with an editor capable of doing so. This will catch mistakes before new commits have to be made to correct them.
 
 == Translations
+=== General
+
 Do not use full-width characters or symbols in translated messages. IE: "！" should be "!".
 
 When adapting source symbols (such as "《", "》", "「", "」"), find an analogue in English that matches the original intent.
 
 This is not a hard rule, but virtually all circumstances it should be followed. The one good exception is using a full-width space ("　") to enforce alignment in certain dialog text.
 
-=== Achievement Names ===
+=== Achievement Names
 .Files
 * `ui\00_message\achievement\achievement_name`
 
@@ -25,7 +27,7 @@ This is not a hard rule, but virtually all circumstances it should be followed. 
 ** Auto-formatting is based on http://daringfireball.net/2008/05/title_case[this scheme].
 ** Except for job level achievements. Which are automatically handled by replication.
 
-=== Location Names ===
+=== Location Names
 .Files
 * `ui\00_message\common\area_list`
 * `ui\00_message\common\field_area_name`
