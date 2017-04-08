@@ -1,4 +1,3 @@
-= Formatting Guidelines
 :toc:
 
 These guidelines specifically pertain to formatting. Please also refer to [Translation Guidelines].
