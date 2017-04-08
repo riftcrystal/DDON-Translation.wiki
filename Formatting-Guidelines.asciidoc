@@ -4,7 +4,7 @@ These guidelines specifically pertain to formatting. Please also refer to [Trans
 
 == XML
 * Indent using two spaces.
-* Do not add a newline after the final closing XML tag.
+* Do not remove the newline after the final closing XML tag.
 * Be careful when adding newlines in translations that you do not add indentation on the newlines.
 * *_Never_* edit original text.
 * Validate your edits using https://github.com/riftcrystal/DDO-Translation/blob/master/message_resource.xsd[message_resource.xsd] with an editor capable of doing so. This will catch mistakes before new commits have to be made to correct them.
