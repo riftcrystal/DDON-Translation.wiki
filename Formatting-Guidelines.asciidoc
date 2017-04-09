@@ -45,7 +45,8 @@ This is not a hard rule, but virtually all circumstances it should be followed. 
 * `ui\00_message\quest_info`
 
 .Guidelines
-Quest info files are broken up in a specific way:
+_Quest info files are broken up in a specific way:_
+
 * First message is the quest title.
 * Second message is the quest summary.
 * All other following messages are quest objectives.
