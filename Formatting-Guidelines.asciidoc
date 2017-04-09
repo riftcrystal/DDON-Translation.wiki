@@ -1,6 +1,6 @@
 :toc:
 
-These guidelines specifically pertain to formatting. Please also refer to [Translation Guidelines].
+These guidelines specifically pertain to formatting. Please also refer to https://github.com/riftcrystal/DDO-Translation/wiki/Formatting-Guidelines[Translation Guidelines].
 
 == XML
 * Indent using two spaces.
