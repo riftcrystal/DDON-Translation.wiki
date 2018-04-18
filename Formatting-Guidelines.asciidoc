@@ -4,6 +4,7 @@ These guidelines specifically pertain to formatting. Please also refer to https:
 
 == TOML
 https://github.com/toml-lang/toml#toml[Spec].
+
 * Be careful when adding newlines in translations that you do not add unnecessary indentation on the newlines.
 * *_Never_* edit original text.
 
