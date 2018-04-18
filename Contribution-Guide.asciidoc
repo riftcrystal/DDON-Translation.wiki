@@ -6,7 +6,7 @@ When doing translation please open up your own branch for your changes. When you
 
 Text data is stored in https://github.com/toml-lang/toml#toml[TOML format].
 
-Each TOML file has an entry for the original Japanese text as a key/value pair `old='(text)'` tag. When entering in your translation simply press enter to make a new line and format your translated text similar to `new='(text)'`. If you are unsure of what this looks like please take a look at some files that have already been translated to see an example.
+Each TOML file has an entry for the original Japanese text as a key/value pair `old='(text)'`. When entering in your translation simply press enter to make a new line and format your translated text similar to `new='(text)'`. If you are unsure of what this looks like please take a look at some files that have already been translated to see an example.
 
 If you plan to are are contributing, please be sure to read through the following guidelines. *These will be enforced and any pull request submitted may be rejected if you fail to follow them.*
 
