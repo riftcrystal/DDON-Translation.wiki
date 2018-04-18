@@ -2,12 +2,10 @@
 
 These guidelines specifically pertain to formatting. Please also refer to https://github.com/riftcrystal/DDO-Translation/wiki/Formatting-Guidelines[Translation Guidelines].
 
-== XML
-* Indent using two spaces.
-* Do not remove the newline after the final closing XML tag.
-* Be careful when adding newlines in translations that you do not add indentation on the newlines.
+== TOML
+https://github.com/toml-lang/toml#toml[Spec].
+* Be careful when adding newlines in translations that you do not add unnecessary indentation on the newlines.
 * *_Never_* edit original text.
-* Validate your edits using https://github.com/riftcrystal/DDO-Translation/blob/master/message_resource.xsd[message_resource.xsd] with an editor capable of doing so. This will catch mistakes before new commits have to be made to correct them.
 
 == Translations
 === General
@@ -16,7 +14,7 @@ Do not use full-width characters or symbols in translated messages. IE: "！" sh
 
 When adapting source symbols (such as "《", "》", "「", "」"), find an analogue in English that matches the original intent.
 
-This is not a hard rule, but virtually all circumstances it should be followed. The one good exception is using a full-width space ("　") to enforce alignment in certain dialog text.
+This is not a hard rule, but virtually all circumstances it should be followed. The one good exception is using a ideographic space ("　") to enforce alignment in certain dialog text.
 
 === Achievement Names
 .Files
